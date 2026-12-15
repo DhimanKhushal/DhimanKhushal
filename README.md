@@ -1,52 +1,36 @@
-<p align="center">
-  <img src="./assets/identity-card.svg" alt="Khushal Singh - Full-Stack Engineer and Developer Trainer" width="100%" />
-</p>
+<img src="./assets/cards/hero.svg" alt="Khushal Singh, full-stack engineer and developer trainer in Ludhiana, Punjab. A whiteboard diagram links product architecture, LMS and ERP workflows, applied AI and developer training, above a bar for each of the last 20 weeks of GitHub contributions." width="100%" />
 
 <p align="center">
-  <a href="https://itskhushal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-191611?style=for-the-badge&logo=vercel&logoColor=F4EBD8" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/khushal-singh-923221241/"><img src="https://img.shields.io/badge/LinkedIn-9A7B43?style=for-the-badge&logo=linkedin&logoColor=F4EBD8" alt="LinkedIn" /></a>
-  <a href="mailto:singhkhushal129@gmail.com"><img src="https://img.shields.io/badge/Email-C7A86B?style=for-the-badge&logo=gmail&logoColor=191611" alt="Email" /></a>
+  <a href="https://itskhushal.vercel.app"><img src="./assets/cards/note-portfolio.svg" alt="Portfolio" width="30%" /></a>
+  <a href="https://www.linkedin.com/in/khushal-singh-923221241/"><img src="./assets/cards/note-linkedin.svg" alt="LinkedIn" width="30%" /></a>
+  <a href="mailto:singhkhushal129@gmail.com"><img src="./assets/cards/note-email.svg" alt="Email" width="30%" /></a>
 </p>
 
 ## Product Engineering, Applied AI & Developer Training
 
 I build role-aware web products, operational workflows, and polished client platforms with Next.js, SvelteKit, Node.js, Prisma, and PostgreSQL. My AI work is applied: service integrations, AI-assisted product flows, and n8n automation - not model training.
 
-<p align="center">
-  <img src="./assets/product-map.svg" alt="Selected projects across education, agency, construction, health, and public web products" width="100%" />
-</p>
-
 ## Selected Work
+
+Most of this is client and product code, so the repositories are private. The links go to the live sites.
 
 | Area | Projects | Built with |
 | --- | --- | --- |
 | Education systems | [WebLiquids Campus OS](https://webliquids.com) | Next.js, Prisma, PostgreSQL |
-| Client platforms | [CodeClousor](https://codeclousor.com) · [Azule Construction](https://azuleconstruction.au) | Next.js, Motion, Tailwind CSS |
-| Service flows | [PsychoWaves](https://psychowaves.org) · [MeMantra](https://memantra.in) · [ScoreLoom](https://scoreloom.com) | SvelteKit, Prisma, JWT, Razorpay |
-| Public builds | [Webcodder](https://github.com/DhimanKhushal/webcoder) · [Property in Vrindavan](https://propertyinvrindavan.co.in) · [Doner Factory Mölndal](https://github.com/DhimanKhushal/donerfactorymolndal) | Next.js, TypeScript, React |
+| Psychology and counselling | [MindScribe](https://www.mindscribe.in) · [Dr. Toch Behavioral Sciences](https://dr-toch-website.vercel.app) | Next.js, SvelteKit, Tailwind CSS |
+| News and publishing | [Dateline Australia](https://dateline-australia.vercel.app): Punjabi-first news site and publishing desk | Next.js, TypeScript |
+| Client platforms | [CodeClousor](https://codeclousor.com) · [Azule Construction](https://azuleconstruction.au) · [One Time Essentials](https://one-time-essentials.vercel.app) | Next.js, Motion, GSAP, Tailwind CSS |
+| Service flows | [PsychoWaves](https://psychowaves.org) · MeMantra · [ScoreLoom](https://scoreloom.com) | SvelteKit, Prisma, JWT, Razorpay |
+| Public builds | [Webcodder](https://github.com/DhimanKhushal/webcodder) · [Property in Vrindavan](https://propertyinvrindavan.co.in) · [Doner Factory Mölndal](https://github.com/DhimanKhushal/donerfactorymolndal) | Next.js, TypeScript, React |
 
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,react,nextjs,svelte,express,postgres,mysql,prisma,tailwind,git,github,vercel&perline=15" alt="JavaScript, TypeScript, Python, Node.js, React, Next.js, Svelte, Express, PostgreSQL, MySQL, Prisma, Tailwind CSS, Git, GitHub, and Vercel" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,react,nextjs,svelte,express,postgres,mysql,prisma,tailwind,git,github,vercel&perline=8&theme=light" alt="JavaScript, TypeScript, Python, Node.js, React, Next.js, Svelte, Express, PostgreSQL, MySQL, Prisma, Tailwind CSS, Git, GitHub, and Vercel" />
 </p>
 
-## Contributions
+## Activity
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-gold.svg" alt="3D graph of GitHub contributions over the last year, with totals and languages" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DhimanKhushal&background=11100D&border=3A3327&stroke=3A3327&ring=C7A86B&fire=E0C28D&currStreakNum=F4EBD8&sideNums=F4EBD8&currStreakLabel=C7A86B&sideLabels=A69B87&dates=A69B87&border_radius=12" alt="Total contributions, current streak and longest streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DhimanKhushal&bg_color=11100D&color=E6D9C1&title_color=F4EBD8&line=C7A86B&point=F0D9A8&area=true&area_color=C7A86B&hide_border=true&radius=12&custom_title=Daily%20contributions" alt="Daily contributions over the last month" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/current-focus.svg" alt="Current focus: product architecture, LMS and ERP workflows, applied AI integrations, and developer training" width="100%" />
-</p>
+<img src="./assets/cards/activity.svg" alt="GitHub activity on a whiteboard: contributions in the last 12 months, all-time contributions, current streak, longest streak, and a bar for each week of the last year." width="100%" />
 
 <p align="center"><i>Build systems that make the next good decision easier.</i></p>

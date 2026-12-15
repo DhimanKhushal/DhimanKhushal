@@ -1,0 +1,31 @@
+{
+  "profile": {
+    "name": "Khushal Singh",
+    "role": "Full-stack engineer and developer trainer",
+    "location": "Ludhiana, Punjab",
+    "diagram": [
+      { "label": "Architecture", "title": "Product architecture" },
+      { "label": "LMS + ERP", "title": "LMS and ERP workflows" },
+      { "label": "Applied AI", "title": "Applied AI integration" },
+      { "label": "Training", "title": "Developer training", "highlight": true }
+    ],
+    "notes": [
+      { "file": "note-portfolio", "label": "Portfolio" },
+      { "file": "note-linkedin", "label": "LinkedIn" },
+      { "file": "note-email", "label": "Email" }
+    ]
+  },
+  "stripWeeks": 20,
+  "palette": {
+    "frame": "#C3C9D1",
+    "tray": "#A9B0BA",
+    "board": "#FCFDFE",
+    "ink": "#1C1E22",
+    "grey": "#5A6270",
+    "blue": "#1D4FB8",
+    "red": "#C42B22",
+    "empty": "#B9C3D3",
+    "note": "#FFE36E",
+    "noteEdge": "#E9C93F"
+  }
+}
